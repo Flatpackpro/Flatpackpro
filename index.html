@@ -34,12 +34,16 @@ section{padding:60px 7%}
 h2{text-align:center;font-size:32px}
 .sub{text-align:center;color:#687386}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px;margin-top:30px}
-.card{background:white;color:#17243a;border:1px solid #e6e2d9;border-radius:9px;padding:22px}.dark .card strong{color:#a88530;font-size:20px}
+.card{background:white;color:#17243a;border:1px solid #e6e2d9;border-radius:9px;padding:22px}
+.dark .card strong{color:#a88530;font-size:20px}
 .card h3{margin-top:0}
 .dark{background:#14223b;color:white}
 .dark h2{color:white}
 .areas{text-align:center;background:#eeeae1}
 .pill{display:inline-block;background:white;padding:12px 20px;border-radius:30px;margin:6px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:30px}
+.gallery a{display:block}
+.gallery img{width:100%;height:320px;object-fit:cover;object-position:center 30%;border-radius:9px;display:block}
 .booking{max-width:650px;margin:auto;background:white;padding:25px;border-radius:10px;border:1px solid #e5e1d8}
 label{display:block;font-weight:bold;font-size:14px;margin:14px 0 6px}
 input,select,textarea{width:100%;padding:13px;border:1px solid #d5d9df;border-radius:5px;font:inherit}
@@ -58,6 +62,7 @@ footer a{color:#e4c47f}
 <nav>
 <a href="#services">Services</a>
 <a href="#prices">Prices</a>
+<a href="#gallery">Our Work</a>
 <a href="#areas">Areas</a>
 <a href="#booking">Contact</a>
 </nav>
@@ -96,6 +101,18 @@ footer a{color:#e4c47f}
 <div class="card"><h3>Full rooms</h3><strong>Custom quote</strong></div>
 </div>
 <p style="text-align:center;color:#e4c47f">Minimum call-out €50. Final prices depend on size, complexity, number of items and access.</p>
+</section>
+
+<section id="gallery">
+<h2>Our Work</h2>
+<p class="sub">Tap a photo to see it full size.</p>
+<div class="gallery">
+<a href="fullroom.jpg" target="_blank" rel="noopener"><img src="fullroom.jpg" alt="Bedroom with assembled three-door sliding wardrobe with mirror, desk and drawer unit" loading="lazy"></a>
+<a href="bathroom-unit-set.jpg" target="_blank" rel="noopener"><img src="bathroom-unit-set.jpg" alt="Bathroom vanity unit and mirror cabinet being fitted" loading="lazy"></a>
+<a href="adjustable-piano-bench.jpg" target="_blank" rel="noopener"><img src="adjustable-piano-bench.jpg" alt="Assembled black adjustable piano stool" loading="lazy"></a>
+<a href="bedroom-unit.jpg" target="_blank" rel="noopener"><img src="bedroom-unit.jpg" alt="Bedroom unit with bed, storage stairs and drawers" loading="lazy"></a>
+<a href="tent.jpg" target="_blank" rel="noopener"><img src="tent.jpg" alt="White party tent with window panels" loading="lazy"></a>
+</div>
 </section>
 
 <section class="areas" id="areas">
